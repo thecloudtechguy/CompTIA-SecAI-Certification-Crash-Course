@@ -1,6 +1,8 @@
 # CompTIA-SecAI-Certification-Crash-Course 
 Repository for CompTIA SecAI Certification Crash Course
+
 https://www.udemy.com/course/comptia-secai-cy0-001-certification-crash-course/?referralCode=1E77439614ABC0618C0D
+
 Prepare to lead at the intersection of cybersecurity and artificial intelligence with the CompTIA SecAI+ (CY0-001) certification. 
 
 This cutting-edge credential, part of CompTIA’s Expansion Series, validates your ability to secure the rapidly evolving AI landscape while simultaneously using AI to supercharge your organization's security posture.
