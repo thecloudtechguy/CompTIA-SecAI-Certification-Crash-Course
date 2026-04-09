@@ -1,5 +1,6 @@
-# CompTIA-SecAI-Certification-Crash-Course
+# CompTIA-SecAI-Certification-Crash-Course 
 Repository for CompTIA SecAI Certification Crash Course
+https://www.udemy.com/course/comptia-secai-cy0-001-certification-crash-course/?referralCode=1E77439614ABC0618C0D
 Prepare to lead at the intersection of cybersecurity and artificial intelligence with the CompTIA SecAI+ (CY0-001) certification. 
 
 This cutting-edge credential, part of CompTIA’s Expansion Series, validates your ability to secure the rapidly evolving AI landscape while simultaneously using AI to supercharge your organization's security posture.
@@ -8,19 +9,19 @@ As AI becomes a cornerstone of modern business, the risks and opportunities it p
 
 Course includes the following resources to enable your success:
 
-Access to DCI Study Group
+- Access to DCI Study Group
 
-Complete Course - Gain access to a Free Digital Crest Institute Certification!
+- Complete Course - Gain access to a Free Digital Crest Institute Certification!
 
-Got Questions - Access to 2 Live Weekly Office Hours/Session on Thursdays (Noon - EST and 7PMEST)
+- Got Questions - Access to 2 Live Weekly Office Hours/Session on Thursdays (Noon - EST and 7PMEST)
 
-Download Full Course Presentation
+- Download Full Course Presentation
 
-Download Full Course eBook (Available March 25th)
+- Download Full Course eBook (Available March 25th)
 
-Download Full Graphical Study Sheets (Online) Links provided
+- Download Full Graphical Study Sheets (Online) Links provided
 
-Full Practice Exams - 200 Plus Practice Questions
+- Full Practice Exams - 200 Plus Practice Questions
 
 What You Will Learn
 
@@ -47,3 +48,5 @@ Who Should Enroll?
 This course is designed for IT professionals with 3-4 years of experience and approximately 2 years of hands-on cybersecurity experience. 
 
 Whether you are a security analyst looking to specialize or a system architect integrating AI into the corporate environment, this certification provides the validated skills needed for the next era of technology.
+
+Course Link:  https://www.udemy.com/course/comptia-secai-cy0-001-certification-crash-course/?referralCode=1E77439614ABC0618C0D 
